@@ -1,0 +1,19 @@
+# MATLAB autosave, backup, and crash files
+*.asv
+*.m~
+*.mlapp~
+*.bak
+*.tmp
+matlab_crash_dump*
+*.mex*
+slprj/
+
+# Generated test/output audio clips (keep folders via .gitkeep)
+audio/corrupted/*.wav
+audio/output/*.wav
+
+# OS & editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
