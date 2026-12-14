@@ -1,12 +1,5 @@
 # AudioClean DSP Studio — Intelligent Audio Interference Removal System
 
-**Course:** Digital Signal Processing (DSP)  
-**Institution:** COMSATS University Islamabad, Abbottabad Campus  
-**Project:** P19 — Remove an Unwanted Tone from Audio  
-**Platform:** MATLAB R2024b (App Designer + modular `.m` DSP functions)
-
----
-
 ## Overview
 
 AudioClean DSP Studio is a dark-themed MATLAB App Designer engineering dashboard for analyzing audio recordings, injecting controlled narrowband sinusoidal interference for validation experiments, computing FFT spectra, automatically detecting unwanted tones, suppressing them with a second-order IIR digital notch filter, and measuring quantitative suppression and distortion metrics.
@@ -25,12 +18,6 @@ AudioClean DSP Studio is a dark-themed MATLAB App Designer engineering dashboard
 - [x] **Stage 7 — Filtering & Validation:** `code/filters/apply_notch_filter.m` implementing causal IIR filtering (`filter(b, a, x)`), before/after time and FFT comparisons, audio playback, and WAV export to `audio/output/`.
 - [x] **Stage 8 — Quantitative Performance Analysis:** `code/analysis/evaluate_filter_performance.m` computing tone attenuation (dB), Input/Output SNR, SNR improvement, desired-signal distortion (%), correlation, residual plots, and CSV logging (`results/measurements/performance_log.csv`).
 - [x] **Stage 9 — Controlled Experiments 1–3:** Reproducible scripts in `experiments/experiment_1..3/` generating `exp1_results.csv`, `exp2_results.csv`, `exp3_results.csv`, and labeled figures in `results/figures/`.
-
-### Remaining (Stages 10–11)
-- [ ] **Stage 10 — Final UI Polish & Unseen-Tone Challenge Verification**
-- [ ] **Stage 11 — 6–10 Page Technical Report, Engineering Notebook, AI-Use Disclosure & Viva Demo**
-
----
 
 ## Project Structure
 
